@@ -268,7 +268,7 @@ Stock Omarchy 4.6.1 with its default Tokyo Night theme, against Omacintosh. Same
 ## How it's built and checked
 
 ```mermaid
-flowchart LR
+flowchart TD
   H["Hyprland 0.57<br/>Lua config"] -- "events, hyprctl" --> S["Omarchy shell<br/>(one Quickshell process)"]
   S --> P["32 plugins"]
   P --> K["macOS kit<br/>tokens, glass, SF Symbols"]
